@@ -6,6 +6,11 @@
 
 Embedded SQL database written in Rust.
 
+> [!WARNING]
+> **This project is no longer maintained and will be archived.**
+> The repository will be made read-only. No further updates, bug fixes, or security patches will be provided, and issues and pull requests will not be accepted.
+> Please do not use MuroDB for new projects. Feel free to fork this repository if you wish to continue its development.
+
 ## Why Try MuroDB
 
 - SQL-first workflow: create tables, insert rows, query immediately from CLI.
@@ -15,7 +20,7 @@ Embedded SQL database written in Rust.
 
 ## Status
 
-MuroDB is under active development.
+MuroDB is no longer under active development (see the archive notice above).
 
 Current core capabilities:
 

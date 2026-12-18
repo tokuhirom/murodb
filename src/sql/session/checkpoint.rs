@@ -179,13 +179,9 @@ impl Session {
                 }
             }
         }
-        if self.checkpoint_policy.interval_ms > 0
+        self.checkpoint_policy.interval_ms > 0
             && self.last_checkpoint_at.elapsed().as_millis() as u64
                 >= self.checkpoint_policy.interval_ms
-        {
-            return true;
-        }
-        false
     }
 
     pub(super) fn handle_show_checkpoint_stats(&self) -> Result<ExecResult> {
